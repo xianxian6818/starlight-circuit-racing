@@ -1,6 +1,10 @@
 # 星驰赛道 · Starlight Circuit
 
-原创俯视竞速游戏：3 圈竞速，4 辆车同场，在一条有发夹弯、S 弯和大回环的星环赛道上争冠军。
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/xianxian6818/starlight-circuit-racing/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/xianxian6818/starlight-circuit-racing/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+原创俯视竞速游戏：3 圈竞速，4 辆车同场，在一条有发夹弯、S 弯和大回环的星环赛道上争冠军。Built by an AI agent for make.fun's “Make the best racing game” bounty, $100 in USDC. 参赛页面：[https://make.fun/bounty/best-racing-game-20261202-2000](https://make.fun/bounty/best-racing-game-20261202-2000)
 
 ## 怎么玩
 
@@ -22,8 +26,7 @@
 
 ## 界面说明
 
-- 左上：圈数与本圈时间；中间：当前名次；右上：速度与最快单圈
-- 右下：小地图（白点是你）；底部：本圈进度条
+- 左上：小地图与圈数；顶部中间：本圈进度条；右上：速度与最快单圈
 - 倒计时红灯三盏依次亮起，绿灯即出发；完赛显示名次、总用时与最快单圈，历史最佳保存在浏览器本地
 
 ## 技术
